@@ -1,0 +1,37 @@
+string request_identity
+string frame_id
+iii_drone_interfaces/Waypoint[] waypoints
+
+bool repeat
+uint32 repeat_from_index
+
+# A non-repeating path ends at final_yaw (frame_id) instead of the last
+# waypoint's yaw when use_final_yaw is set: the turn is flown along the last
+# segment instead of in a separate maneuver at the endpoint.
+bool use_final_yaw
+float32 final_yaw
+
+# The mission's final maneuver (PX4 Hold takes over after it): a non-repeating
+# path completes once streamed to its end with the vehicle within
+# /control/maneuver_controller/mission_end_arrival_distance_m of the endpoint
+# and slower than mission_end_arrival_max_speed_m_s, instead of the precise
+# arrival and settle that stops near the conductor need.
+bool mission_end_arrival
+
+# The path always flies at the configured trajectory interpolation limits
+# (/control/trajectory_interpolator/interpolation_*); there is no per-goal
+# speed, acceleration or jerk override.
+---
+bool success
+uint32 final_waypoint_index
+string reason
+iii_drone_interfaces/Reference target_reference
+# Why the goal did not succeed: a stable code (ManeuverReasonCode; empty on
+# success). `reason` is the operator-readable message.
+string reason_code
+---
+uint32 active_waypoint_index
+uint32 active_primitive_index
+float32 path_progress
+nav_msgs/Path planned_path
+geometry_msgs/PoseStamped vehicle_pose

@@ -1,0 +1,62 @@
+{
+  "schema": "iii.configuration-package/v1",
+  "manifest_id": "e7aba4aeaf3ffd635404c7a58886686f28dbc84e76ff6e51f6ceea3d453bd67c",
+  "package_version": "2.2.0",
+  "configuration_schema_version": 1,
+  "compatibility": {
+    "readable": {
+      "minimum": 1,
+      "maximum": 1
+    },
+    "upgrade_from": {
+      "minimum": 1,
+      "maximum": 1
+    },
+    "downgrade_from": {
+      "minimum": 1,
+      "maximum": 1
+    }
+  },
+  "artifacts": [
+    {
+      "path": "configuration-package.schema.json",
+      "sha256": "3209bc330fb413b65deb7c016fd464931baf296fe09dfc8b8e3c6835a609a877"
+    },
+    {
+      "path": "migrations.json",
+      "sha256": "766e054dff06317c6231ed5c1faeef67f639eb774a5ba015ea5c9bcf7809f02e"
+    },
+    {
+      "path": "profiles.json",
+      "sha256": "23801644c7632304fa5dedea08aa8f821dbdac4e6b6ba0b577f487f635f7132e"
+    },
+    {
+      "path": "schema/parameter_manifest.yaml",
+      "sha256": "8c8e7d8685c57f20d276d312b6238b8e0d7cd55709906c8b600e52767718f253"
+    },
+    {
+      "path": "tracked_defaults/real/default.yaml",
+      "sha256": "6af0550fa017b3d97e24d586549b5f5b6f447b1446ad06824c8c6cef43fd0ea7"
+    },
+    {
+      "path": "tracked_defaults/sim/default.yaml",
+      "sha256": "c3eaf328a5c06d1eb349aa1f54efd7cad0cdd8f3e7cb512586ae6b4693f31aaf"
+    }
+  ],
+  "tracked_sets": [
+    {
+      "profile": "real",
+      "set_id": "default",
+      "default": true,
+      "path": "tracked_defaults/real/default.yaml",
+      "sha256": "6af0550fa017b3d97e24d586549b5f5b6f447b1446ad06824c8c6cef43fd0ea7"
+    },
+    {
+      "profile": "sim",
+      "set_id": "default",
+      "default": true,
+      "path": "tracked_defaults/sim/default.yaml",
+      "sha256": "c3eaf328a5c06d1eb349aa1f54efd7cad0cdd8f3e7cb512586ae6b4693f31aaf"
+    }
+  ]
+}

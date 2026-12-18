@@ -1,0 +1,36 @@
+[submodule "PX4-Autopilot"]
+	path = PX4-Autopilot
+	url = https://github.com/DIII-SDU-Group/PX4-Autopilot.git
+[submodule "src/BehaviorTree.CPP"]
+	path = src/BehaviorTree.CPP
+	url = https://github.com/DIII-SDU-Group/BehaviorTree.CPP.git
+[submodule "src/BehaviorTree.ROS2"]
+	path = src/BehaviorTree.ROS2
+	url = https://github.com/DIII-SDU-Group/BehaviorTree.ROS2.git
+[submodule "src/Micro-XRCE-DDS-Agent"]
+	path = src/Micro-XRCE-DDS-Agent
+	url = https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
+[submodule "src/dynamic_message_introspection"]
+	path = src/dynamic_message_introspection
+	url = https://github.com/DIII-SDU-Group/dynamic_message_introspection.git
+[submodule "src/iwr6843aop-ROS2-pkg"]
+	path = src/iwr6843aop-ROS2-pkg
+	url = https://github.com/DIII-SDU-Group/iwr6843aop-ROS2-pkg.git
+[submodule "src/magnetic-charger-gripper-ros2"]
+	path = src/magnetic-charger-gripper-ros2
+	url = https://github.com/DIII-SDU-Group/magnetic-charger-gripper-ros2.git
+[submodule "src/micro-ROS-Agent"]
+	path = src/micro-ROS-Agent
+	url = https://github.com/DIII-SDU-Group/micro-ROS-Agent.git
+[submodule "src/micro_ros_msgs"]
+	path = src/micro_ros_msgs
+	url = https://github.com/DIII-SDU-Group/micro_ros_msgs.git
+[submodule "src/px4-ros2-interface-lib"]
+	path = src/px4-ros2-interface-lib
+	url = https://github.com/DIII-SDU-Group/px4-ros2-interface-lib.git
+[submodule "src/px4_msgs"]
+	path = src/px4_msgs
+	url = https://github.com/DIII-SDU-Group/px4_msgs.git
+[submodule "src/III-Drone-Simulation/Gazebo-simulation-assets"]
+	path = src/III-Drone-Simulation/Gazebo-simulation-assets
+	url = https://github.com/DIII-SDU-Group/Gazebo-simulation-assets.git

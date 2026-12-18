@@ -1,0 +1,31 @@
+iii_drone_interfaces/State state
+iii_drone_interfaces/Reference reference
+bool use_start_reference
+iii_drone_interfaces/Reference start_reference
+
+bool set_reference
+bool reset
+
+iii_drone_interfaces/TrajectoryMode trajectory_mode
+
+# Cable-aware planning only: the lowest altitude (world z, m) the planned
+# path may reach, usually the ground estimate plus the minimum target
+# altitude. The path never descends below the lower of its start and target
+# and this floor. Without it (has_altitude_floor false), the lower of start
+# and target is the floor.
+bool has_altitude_floor
+float64 altitude_floor_m
+
+---
+bool success
+string error_message
+# The failure's stable code (ManeuverReasonCode PLANNING_TIME_LIMIT,
+# PLANNER_NO_PATH or PLANNER_FAILED); empty on success.
+string reason_code
+iii_drone_interfaces/ReferenceTrajectory reference_trajectory
+
+# Cable-aware planning only: one line describing the plan this request made
+# (path, A* search and grid size, path length, trajectory, planning time and
+# CPU), on success and on failure; empty when the request only sampled the
+# active trajectory.
+string plan_summary

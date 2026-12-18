@@ -1,0 +1,69 @@
+# colcon workspace outputs
+build/
+install/
+log/
+!scripts/build/
+
+# Runtime daemon IPC/state and installed configuration
+runtime/
+.config/*
+!.config/.gitignore
+
+# Local CLI state and caches
+.cache/
+.iii/
+artifacts/
+tmp/
+
+# Simulator/runtime outputs
+core.*
+dataman
+datasets/
+symlink_install_manifest.txt
+/etc
+/test_data
+
+# Flight data (PX4 logs, rosbags) pulled to the workspace: flight-data/ keeps
+# its own .gitignore that ignores everything else in it.
+
+# Parameter sets pulled from a runtime host (iii config snapshot pull).
+config-snapshots/
+
+# Cross-compilation workspace outputs (cc_ws keeps only the toolchain file,
+# the emulation wrapper and the snapshot key).
+cc_ws/build/
+cc_ws/install/
+cc_ws/log/
+cc_ws/src/
+cc_ws/setup/
+
+# Local analysis data and packaging outputs
+deployment/build/
+data_analysis/
+rosbags/
+
+# Core package local outputs
+src/III-Drone-Core/logging/*
+src/III-Drone-Core/docs/build/
+
+# Ground-control frontend build outputs
+src/III-Drone-GC/frontend/dist/
+node_modules/
+/package.json
+/package-lock.json
+
+# Python caches and packaging outputs
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and OS noise
+**/.*.swp
+.vscode/
+.idea/
+.DS_Store
+COLCON_IGNORE

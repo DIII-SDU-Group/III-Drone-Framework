@@ -1,0 +1,14 @@
+# External (third-party and forked) repositories, kept as git submodules.
+# Format: <path> <pinned commit> <url>
+PX4-Autopilot 9bba79da0940ddff1e09d2e59ff4c188e5403055 https://github.com/DIII-SDU-Group/PX4-Autopilot.git
+src/BehaviorTree.CPP 3ff6a32ba0497a08519c77a1436e3b81eff1bcd6 https://github.com/DIII-SDU-Group/BehaviorTree.CPP.git
+src/BehaviorTree.ROS2 c72596242684ed6f03796665908d337269afb4b3 https://github.com/DIII-SDU-Group/BehaviorTree.ROS2.git
+src/Micro-XRCE-DDS-Agent 73622810d984349b80bbac0ef55fc0b694d62222 https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
+src/dynamic_message_introspection 5ad2f03ec713818dafe0926c81225d6351d65268 https://github.com/DIII-SDU-Group/dynamic_message_introspection.git
+src/iwr6843aop-ROS2-pkg 0a9ed21fa8c7d533e6771b45616591f570c00397 https://github.com/DIII-SDU-Group/iwr6843aop-ROS2-pkg.git
+src/magnetic-charger-gripper-ros2 866750b7b992ea1ba9af68df35fdab9d6b70e629 https://github.com/DIII-SDU-Group/magnetic-charger-gripper-ros2.git
+src/micro-ROS-Agent 52abdf5a9897637b2539cb1c239e1ec4fa92e01c https://github.com/DIII-SDU-Group/micro-ROS-Agent.git
+src/micro_ros_msgs e65ab21bd0733ebff2af6317d573cc584efa5893 https://github.com/DIII-SDU-Group/micro_ros_msgs.git
+src/px4-ros2-interface-lib 809e422bfd088a6f5a30105eb36eb2e4cf52c02a https://github.com/DIII-SDU-Group/px4-ros2-interface-lib.git
+src/px4_msgs 5e0e33cc6f192c1ad10548ffb25473fb618b9858 https://github.com/DIII-SDU-Group/px4_msgs.git
+src/III-Drone-Simulation/Gazebo-simulation-assets 3062502dcad059c7cd7e7e8fd8dd62b6c270d5db https://github.com/DIII-SDU-Group/Gazebo-simulation-assets.git

@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>iii_drone_supervision</name>
+  <version>0.0.0</version>
+  <description>Package containing the III-Drone-Supervisor node responsible for system bringup and node management through the ROS2 lifecycle API, as well as the ManagedNodeWrapper generic ROS2 node for wrapping any process as a managed node.</description>
+  <maintainer email="ffn@sdu.dk">Drone Infrastructure Inspection and Interaction Group</maintainer>
+  <license>MIT</license>
+
+  <depend>iii_drone_interfaces</depend>
+  <depend>iii_drone_configuration</depend>
+  <depend>px4_msgs</depend>
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+  <depend>ament_index_python</depend>
+
+  <exec_depend>iii_drone_core</exec_depend>
+  <exec_depend>magnetic_charger_gripper</exec_depend>
+  <exec_depend>magnetic_charger_gripper_interfaces</exec_depend>
+  <exec_depend>iii_drone_mission</exec_depend>
+  <exec_depend>iii_drone_contracts</exec_depend>
+  <exec_depend condition="$III_SYSTEM_PROFILE == 'sim'">iii_drone_simulation</exec_depend>
+  <exec_depend condition="$III_SYSTEM_PROFILE == 'sim'">magnetic_charger_gripper_sim</exec_depend>
+  <!-- Live visualization (iii viz start): the forwarding bridge. -->
+  <exec_depend>domain_bridge</exec_depend>
+  <exec_depend>rosidl_runtime_py</exec_depend>
+  <!-- A boot service's own status (StatusTopicSpec: the pose relay's health). -->
+  <exec_depend>diagnostic_msgs</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

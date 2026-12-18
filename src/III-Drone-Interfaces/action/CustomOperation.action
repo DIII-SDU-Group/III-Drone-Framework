@@ -1,0 +1,20 @@
+string operation
+string arguments_json
+string request_id
+---
+bool success
+string operation
+string result_json
+string error
+# Stable code of the failure (ManeuverReasonCode; empty on success): the
+# underlying maneuver's code when Core refused or failed it, otherwise the
+# operation's own (CANCELLED, REFERENCE_OWNERSHIP_LOST, NOT_IN_CONTROL, ...).
+# Clients decide on this code, never on `error`'s wording.
+string error_code
+# True when the maneuver controller refused the underlying goal at admission
+# (`error` reads "<operation> rejected: <reason>").
+bool goal_refused
+---
+string operation
+string state
+string feedback_json

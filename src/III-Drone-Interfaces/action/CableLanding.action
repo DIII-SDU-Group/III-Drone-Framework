@@ -1,0 +1,12 @@
+string request_identity
+int32 target_cable_id
+---
+bool success
+# Why the goal did not succeed: a stable code (ManeuverReasonCode; empty on
+# success) and the operator-readable message.
+string reason_code
+string reason
+---
+nav_msgs/Path planned_path
+geometry_msgs/PoseStamped vehicle_pose
+float32 distance_vehicle_to_cable

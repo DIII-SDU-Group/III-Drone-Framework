@@ -1,0 +1,5 @@
+# Remove the stored powerline overview of the current profile from memory and
+# disk (file and backup).
+---
+bool success
+string message

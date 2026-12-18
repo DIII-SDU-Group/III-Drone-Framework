@@ -1,0 +1,23 @@
+string request_identity
+int32 target_cable_id
+
+float32 target_cable_distance
+
+# Optional: the route flown right after the take-off (Leave Cable's return
+# route), in return_route_frame_id. Core plans it from the take-off's frozen
+# target at rest while the take-off flies; the FollowWaypointPath goal for the
+# same route that starts within
+# /control/maneuver_controller/waypoint_path_start_tolerance_m of that target
+# uses the plan instead of planning again. Empty: nothing is pre-planned.
+string return_route_frame_id
+iii_drone_interfaces/Waypoint[] return_route_waypoints
+---
+bool success
+# Why the goal did not succeed: a stable code (ManeuverReasonCode; empty on
+# success) and the operator-readable message.
+string reason_code
+string reason
+---
+nav_msgs/Path planned_path
+geometry_msgs/PoseStamped vehicle_pose
+float32 distance_vehicle_to_cable

@@ -1,0 +1,18 @@
+# Place, refresh or release a hold at III's arming authority
+# (docs/runtime-launch-and-node-graph.md, "Arming authority"). PX4 denies
+# arming while any hold is active. A hold lives for its ttl: the owner keeps
+# it by repeating OP_HOLD well before the ttl ends; a hold not refreshed in
+# time expires, so a dead owner never blocks arming for longer than its ttl.
+
+uint8 OP_HOLD = 0      # place or refresh the owner's hold (owner, reason, ttl_s)
+uint8 OP_RELEASE = 1   # release the owner's hold (owner)
+
+uint8 op
+string owner           # a stable key per hold, e.g. "system_daemon/px4_log_download"
+string reason          # shown to the operator, e.g. "PX4 log download running"
+float64 ttl_s          # > 0; longer than the authority's maximum is cut to it
+---
+bool accepted
+string message
+float64 ttl_s          # the ttl applied; refresh well before it ends
+bool px4_registered    # whether PX4 currently asks the authority's arming check

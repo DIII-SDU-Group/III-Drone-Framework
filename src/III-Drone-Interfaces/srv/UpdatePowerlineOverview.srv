@@ -1,0 +1,6 @@
+int8 timeout_s
+string flight_id    # recorded with the capture; empty when unknown
+---
+bool success
+string message
+iii_drone_interfaces/OverviewCaptureMetadata capture

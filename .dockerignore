@@ -1,0 +1,38 @@
+# Generated ROS workspace outputs
+build/
+install/
+log/
+runtime/
+
+# Cross-compilation workspace outputs. Dockerfile.cc copies only cc_ws's three
+# tracked files.
+cc_ws/build/
+cc_ws/install/
+cc_ws/log/
+cc_ws/src/
+cc_ws/setup/
+deployment/build/
+
+# PX4 is mounted from the workspace at runtime and is not copied into images.
+PX4-Autopilot/
+
+# Runtime/analysis datasets are mounted at runtime, not baked into images.
+testing/
+data_analysis/
+rosbags/
+
+# VCS state is not needed in image layers.
+.git/
+
+# Python and test caches
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+
+# Common editor and OS noise
+node_modules/
+**/node_modules/
+.vscode/
+.idea/
+.DS_Store

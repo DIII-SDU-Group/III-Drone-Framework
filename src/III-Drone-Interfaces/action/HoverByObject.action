@@ -1,0 +1,12 @@
+string request_identity
+iii_drone_interfaces/Target target
+
+float32 duration_s # The duration for which the maneuver controller will keep publishing references before becoming idle.
+bool sustain_action # If true, the maneuver controller will sustain the action running for the duration of the maneuver. Otherwise, it will succeed immediately but keep providing references for the duration.
+
+---
+# Why the goal did not succeed: a stable code (ManeuverReasonCode; empty on
+# success) and the operator-readable message.
+string reason_code
+string reason
+---

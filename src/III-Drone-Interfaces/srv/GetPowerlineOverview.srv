@@ -1,0 +1,13 @@
+---
+# The stored overview, projected into the current world frame (world_origin)
+# on this call. success is false when nothing is stored or the current PX4
+# origin is unavailable (overview_gnss_only then says one is stored).
+iii_drone_interfaces/Powerline stored_powerline
+
+bool success
+bool overview_in_frame
+bool overview_gnss_only
+string overview_source
+string message
+iii_drone_interfaces/LocalFrameOrigin world_origin
+iii_drone_interfaces/OverviewCaptureMetadata capture

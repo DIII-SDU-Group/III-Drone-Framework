@@ -1,0 +1,17 @@
+string request_identity
+string frame_id
+geometry_msgs/Point target_position
+float32 target_yaw
+bool blend_to_next
+bool ignore_altitude
+float32 completion_position_tolerance_m
+---
+bool success
+iii_drone_interfaces/Reference target_reference
+# Why the goal did not succeed: a stable code (ManeuverReasonCode; empty on
+# success) and the operator-readable message.
+string reason_code
+string reason
+---
+nav_msgs/Path planned_path
+geometry_msgs/PoseStamped vehicle_pose

@@ -1,0 +1,44 @@
+# A maneuver consumer (the mission executor, a Custom Operation) releases
+# what it owns in Core. Core ends every maneuver owner minted by that
+# producer, scoped to request identities of producer_epoch whose counter is
+# <= last_request_counter: queued goals are removed, an executing goal ends
+# without controlled-cancel ACK waits, a late goal is accepted and aborted
+# without executing, and a completed retained owner (terminal hold, object
+# session, idle callback) is retired instead of waiting for native-navigation
+# inference or ACK timeouts.
+#
+# reason says why; Core's log and trace name it, nothing else depends on it.
+# Mission Exit: PX4 took command authority away from the mission executor.
+uint8 REASON_OPERATOR_MODE_CHANGE=0
+uint8 REASON_OPERATOR_STICK_OVERRIDE=1
+uint8 REASON_FAILSAFE=2
+# Unspecified; no III caller sends it.
+uint8 REASON_OTHER=3
+# A new run or a new activation releases what earlier runs of the consumer left.
+uint8 REASON_FRESH_RUN=4
+# PX4 left the consumer's mode (a Custom Operation deactivated); px4_nav_state
+# is the navigation state PX4 switched to.
+uint8 REASON_MODE_DEACTIVATED=5
+# The consumer hands flight to a PX4 mode (the mission's Land); px4_nav_state
+# is that mode.
+uint8 REASON_PX4_HANDOFF=6
+# Mission Exit: the gripper latch was lost during a Land on the cable and the
+# mission executor aborted the Land into Hold.
+uint8 REASON_CABLE_LATCH_LOST=7
+
+# px4_nav_state when the consumer does not know it (a fresh run, or a
+# deactivation whose new state it has not seen yet). PX4 states are 0..31.
+uint8 NAV_STATE_UNKNOWN=255
+
+# "mri1-" followed by the 32 hex digit process epoch of the request identities.
+string producer_epoch
+uint64 last_request_counter
+uint8 reason
+# PX4 navigation state of the release (diagnostic only), or NAV_STATE_UNKNOWN.
+uint8 px4_nav_state
+---
+bool accepted
+string reason
+uint32 cleared_queued_count
+uint32 released_active_count
+uint32 retired_owner_count
